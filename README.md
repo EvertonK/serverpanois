@@ -1,0 +1,2 @@
+# serverpanois
+jogar
